@@ -41,8 +41,8 @@
   "notes": "Seeded 2026-09-26 by Claude (Catalog Integrity Task 2.2, Gaston/Mecklenburg pass). Not verified: open the source before setting trust to verified_local. Prefill proposed: amount_min=750.0, amount_max=750.0, counties_allowed=['Gaston', 'Lincoln'].",
   "provenance": {
     "added_on": "2026-09-26",
-    "checked_by": null,
-    "checked_on": null,
+    "checked_by": "verify_catalog",
+    "checked_on": "2026-12-06",
     "source_kind": "community_foundation",
     "verified_by": "daedwards06",
     "verified_on": "2026-09-26"

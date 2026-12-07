@@ -120,8 +120,8 @@
   "notes": "Seeded 2026-09-26 by Claude through the Add Award prefill path (Catalog Integrity Task 2.2). Not verified: open the source page before setting trust to verified_local. Prefill missed: counties (the list is in a linked PDF; the page shows only 'Clay'); amount read as $3,500 (per year) rather than the $14,000 four-year total.",
   "provenance": {
     "added_on": "2026-09-26",
-    "checked_by": null,
-    "checked_on": null,
+    "checked_by": "verify_catalog",
+    "checked_on": "2026-12-06",
     "source_kind": "sponsor_site",
     "verified_by": "daedwards06",
     "verified_on": "2026-09-26"
